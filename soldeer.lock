@@ -14,10 +14,10 @@ integrity = "fa706c8a7caf3426c90f75e6aafa3224b0a6c899b490800cf6944e4ec42f9344"
 
 [[dependencies]]
 name = "rain-deploy"
-version = "0.1.47"
-url = "https://soldeer-revisions.s3.amazonaws.com/rain-deploy/0_1_47_03-12-2026_11:33:35_rain.zip"
-checksum = "eed10ed2c940291a511c38d6c2741a93e3dab7a4bef00e2b912549d5fec8c93c"
-integrity = "4ea80415debbb23d385f3d842d4b610613b115125aa3d9516f25e9c63e2b1b48"
+version = "0.1.61"
+url = "https://soldeer-revisions.s3.amazonaws.com/rain-deploy/0_1_61_15-12-2026_04:10:26_rain.zip"
+checksum = "d951e115a43a0aa6185061d0f31e1173c469d6b437fd5bceb7bd6381c6ea7ca3"
+integrity = "4732b78a3b19932278684a62ff8703d8e05d440f8b9774d3df6005917389827c"
 
 [[dependencies]]
 name = "rain-extrospection"
@@ -28,10 +28,10 @@ integrity = "cc5984c67cf1b096bb4b8337b8b65e8604646c676d063cad791ab69106272b3b"
 
 [[dependencies]]
 name = "rain-intorastring"
-version = "0.1.5"
-url = "https://soldeer-revisions.s3.amazonaws.com/rain-intorastring/0_1_5_18-11-2026_18:59:17_rain.zip"
-checksum = "88142790d681d824015ff88c4414b16027975b7c8aef3230fd8701b360f3330d"
-integrity = "cde0233ecd88f7cc2a1df05a40c6a8b4b123ce8894dbacbf5e8d3afba2666873"
+version = "0.1.6"
+url = "https://soldeer-revisions.s3.amazonaws.com/rain-intorastring/0_1_6_15-12-2026_12:57:51_rain.zip"
+checksum = "092edd6d0f01c9f9319cb46705b1b427f14cdfb4b114cb5a66a128c5fec60163"
+integrity = "8588945e7203b678d0c8948c4e24f87b8f6847fbc5b2653e9752a00b5bf64acb"
 
 [[dependencies]]
 name = "rain-lib-memkv"
@@ -56,10 +56,10 @@ integrity = "857d22060d058ec173e88448c2d44f0cb884b2381669d0dbe1d3bebb168715ea"
 
 [[dependencies]]
 name = "rain-math-float"
-version = "0.3.13"
-url = "https://soldeer-revisions.s3.amazonaws.com/rain-math-float/0_3_13_17-11-2026_20:38:11_rain.math.zip"
-checksum = "ae2fddecf250cb2718636e05e6511e70228bd8811a3303506efa9bb0af19934e"
-integrity = "e0b9cfd9cf19f826b996724a61b078eea9f341183a4cd8f0a8c4e4a5599f7e8c"
+version = "0.3.14"
+url = "https://soldeer-revisions.s3.amazonaws.com/rain-math-float/0_3_14_15-12-2026_13:03:09_rain.math.zip"
+checksum = "912f1dba8d7a944552fa89299cae957c57f40d8e6624da475fe42cd7f1143190"
+integrity = "27387974c3b9a0795ac2f964bd4fd2bd226b03478d2717c44e5c68dbe3f5c313"
 
 [[dependencies]]
 name = "rain-math-float-deploy"
@@ -91,10 +91,10 @@ integrity = "e7508cd81a998a67118a0fca314d504dc62850d6b535d29c824f696f214e4b23"
 
 [[dependencies]]
 name = "rain-string"
-version = "0.3.11"
-url = "https://soldeer-revisions.s3.amazonaws.com/rain-string/0_3_11_17-11-2026_14:17:32_rain.zip"
-checksum = "dc406b191e47c8c0fdf971c8924e4d26d24cfaaa0bcd6cc8f225941f6ffba09a"
-integrity = "2143e5e700610b6e8d9eb944589b9b56e4e7ce744304dba3e63b44aa39ea922a"
+version = "0.3.12"
+url = "https://soldeer-revisions.s3.amazonaws.com/rain-string/0_3_12_14-12-2026_19:14:10_rain.zip"
+checksum = "3577eb0cab2034fa696484f72b0a3e040b6e32590e25e9977389d9fff8b05aee"
+integrity = "046da27331bf5b6093410bd183ef59ba463dfbd3c2f3ca90e22b8b7b41bbd0cb"
 
 [[dependencies]]
 name = "rain-tofu-erc20-decimals"
